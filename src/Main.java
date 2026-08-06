@@ -6,6 +6,7 @@ public class Main {
 
         s.id = 101;
         s.name = "Karthik";
+        
 
         System.out.println("Student ID : " + s.id);
         System.out.println("Student Name : " + s.name);
